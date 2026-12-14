@@ -1,4 +1,4 @@
-# Fox News and the Vote — PS4 website
+# Fox News and Voting: An Interactive Exploration
 
 [Open the interactive website](https://fox-news-and-the-vote-ps4.tinyknack33.chatgpt.site)
 
